@@ -1,0 +1,37 @@
+/* all common css starts here */
+*{
+    margin:0;
+    padding:0;
+
+}
+/* all common css ends here */
+
+.board{
+    width:480px;
+    height:480px;
+    border:50px solid rgb(63, 37, 4);
+    border-radius: 10px;
+    margin:30px auto;
+}
+
+.row{
+    display:flex;
+    height:60px;
+}
+
+.white{
+    width:60px;
+    height:60px;
+    background:white;
+}
+
+.black{
+    width:60px;
+    height:60px;
+    background:rgb(160, 113, 113);
+
+}
+img{
+    width:100%;
+    height:auto;
+}
